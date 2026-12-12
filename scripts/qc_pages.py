@@ -22,7 +22,7 @@ import argparse
 import os
 import re
 
-VERSION = "1.8.3"
+VERSION = "1.8.5"
 
 # 页标记：兼容 "=== 第 1 页 [OCR] ===" / "=== 第 1 页 ===" / 带全角空格
 PAGE_RE = re.compile(r"^={2,}\s*第\s*(\d+)\s*页([^=\n]*)={2,}\s*$", re.M)

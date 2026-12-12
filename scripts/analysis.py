@@ -31,7 +31,7 @@ import os
 import re
 import sys
 
-VERSION = "1.8.3"
+VERSION = "1.8.5"
 from collections import OrderedDict, defaultdict
 
 PAGE_RE = re.compile(r"^===\s*第\s*(\d+)\s*页\s*(\[OCR\])?\s*===\s*$")
